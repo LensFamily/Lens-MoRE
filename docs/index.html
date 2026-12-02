@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training. Explore sequential edits and text-to-image generation from one dense model.">
+  <title>Lens-MoRE — Unified Image Generation and Editing</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="assets/data/gallery.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#demo">Skip to the demo</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Lens-MoRE home"><img src="assets/logo.svg" width="32" height="32" alt=""><span>Lens<span class="accent">-MoRE</span></span></a>
+    <nav aria-label="Main navigation"><a href="#demo">Demo</a><a href="#editing">Editing</a><a href="#generation">Generation</a><a href="#method">Method</a><a href="#data">Data</a><a href="#results">Results</a></nav>
+    <span class="private-label">Private preview</span>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <p class="eyebrow hero-eyebrow">ONE MODEL. GENERATE. EDIT. REIMAGINE.</p>
+      <h1 id="page-title"><img src="assets/logo.svg" width="78" height="78" alt="">Lens<span class="accent">-MoRE</span></h1>
+      <h2>Unified Image Generation and Editing<br class="desktop-break"> with Sparse-to-Dense Post-Training</h2>
+      <p class="hero-description">From the first idea to the final detail.<br>Bring images to life, then make them your own.</p>
+      <div class="authors" aria-label="Authors"><span>Qinhong Yang<sup>1</sup></span><span>Yanchen Dong<sup>2</sup></span><span>Xiuyu Wu<sup>3</sup></span><span>Sirui Zhang<sup>1</sup></span><span>Yunuo Chen<sup>4</sup></span><span>Jinjing Zhao<sup>5</sup></span><span>Dong Chen<sup>6</sup></span><span>Fangyun Wei<sup>6</sup></span><span>Tianyi Wei<sup>6</sup></span><span>Ziyu Wan<sup>6</sup></span><span>Dongdong Chen<sup>6</sup></span><span>Ji Li<sup>6</sup></span><span>Xulin Li<sup>1</sup></span><span>Tao Gong<sup>1</sup></span><span>Qi Chu<sup>1</sup></span><span>Nenghai Yu<sup>1</sup></span></div>
+      <div class="affiliations"><span><sup>1</sup> USTC</span><span><sup>2</sup> Peking University</span><span><sup>3</sup> Nankai University</span><span><sup>4</sup> Shanghai Jiao Tong University</span><span><sup>5</sup> University of Sydney</span><span><sup>6</sup> Microsoft</span></div>
+      <div class="hero-actions">
+        <a class="button primary" href="#demo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7z"/></svg>Watch the demo</a>
+        <a class="button" href="https://github.com/LensFamily/Lens-MoRE" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg>Project repository</a>
+        <a class="button paper-button" href="assets/paper/Lens-MoRE.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9zM14 3v6h6M8 13h8M8 17h5"/></svg>Paper <span>PDF</span></a>
+      </div>
+      <div class="hero-facts" aria-label="Model overview"><span><strong>4B</strong> dense backbone</span><span>Text-to-image <strong>+</strong> editing</span><span>No expert routing at inference</span></div>
+    </section>
+
+    <section class="demo-section wrap" id="demo" aria-labelledby="demo-title">
+      <div class="section-heading demo-heading"><div><p class="eyebrow">LENS-MORE IN MOTION</p><h2 id="demo-title">A few words. A new possibility.</h2></div><div class="segmented" id="scene-picker" role="group" aria-label="Choose a demo scene"></div></div>
+      <div class="demo-shell">
+        <div class="demo-media">
+          <video id="demo-video" controls muted playsinline loop preload="metadata" aria-label="Lens-MoRE sequential image editing demonstration" poster="assets/images/cafe-step-0.webp"><source src="assets/video/cafe.mp4" type="video/mp4"><p>Your browser cannot play this video. Use the steps to inspect each image.</p></video>
+          <img id="demo-still" src="assets/images/cafe-step-0.webp" width="1280" height="960" alt="Original cafe scene" hidden>
+          <div class="media-topline"><span>Lens-MoRE</span><span id="demo-mode">Original</span></div>
+          <div class="video-progress" aria-hidden="true"><span id="video-progress"></span></div>
+        </div>
+        <div class="demo-copy">
+          <p class="eyebrow" id="scene-category">SEQUENTIAL IMAGE EDITING</p>
+          <h3 id="scene-title">Make yourself<br>at home.</h3>
+          <p id="scene-description">A quiet café, reimagined one instruction at a time. Every edit starts from the previous result.</p>
+          <div class="edit-steps" id="edit-steps" role="group" aria-label="Inspect editing steps"></div>
+          <div class="playback-controls"><button id="play-pause" type="button" aria-label="Pause demo">Pause</button><button id="replay" type="button">Replay</button><button id="inspect-sequence" type="button">View details</button></div>
+          <p class="playback-note">Real model outputs · condensed playback</p>
+        </div>
+      </div>
+      <p class="demo-footnote">An image, an instruction, and the same model. Select any step to inspect the result, or replay the complete sequence.</p>
+    </section>
+
+    <section class="section wrap" id="editing" aria-labelledby="editing-title">
+      <div class="section-heading"><div><p class="eyebrow">INSTRUCTION-BASED EDITING</p><h2 id="editing-title">Change the detail.<br>Keep the story.</h2></div><p>Color, objects, seasons, and text. Drag to compare each input with its edited result, and open a case to read the full instruction.</p></div>
+      <div class="filter-bar"><div class="filters" id="edit-filters" role="group" aria-label="Filter editing examples"></div><p id="edit-count" class="result-count" aria-live="polite"></p></div>
+      <div class="editing-grid" id="editing-grid"></div>
+    </section>
+
+    <section class="generation-band" id="generation" aria-labelledby="generation-title"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">TEXT-TO-IMAGE GENERATION</p><h2 id="generation-title">Start with imagination.</h2></div><p>Landscapes, small wonders, and words that belong in the picture. Explore selected generations and the prompts behind them.</p></div>
+      <div class="filter-bar"><div class="filters" id="generation-filters" role="group" aria-label="Filter generated images"></div><p id="generation-count" class="result-count" aria-live="polite"></p></div>
+      <div class="generation-grid" id="generation-grid"></div>
+      <p class="section-note">Curated qualitative examples, generated with Lens-MoRE. Click an image for its prompt and sampling settings.</p>
+    </div></section>
+
+    <section class="section wrap method-section" id="method" aria-labelledby="method-title">
+      <div class="section-heading"><div><p class="eyebrow">SPECIALIZE, THEN DISTILL</p><h2 id="method-title">Shared knowledge.<br>Specialized capabilities.</h2></div><p>Lens-MoRE combines a routed teacher with on-policy distillation to bring generation and editing together in a single dense model.</p></div>
+      <div class="method-diagram" role="img" aria-label="Lens-1.5-Base initializes MoE-NFT, which learns one shared expert and four private experts. MoRE-OPD distills the frozen routed teacher into one dense model for generation and editing.">
+        <div class="method-node base-node"><span class="diagram-label">UNIFIED BASE</span><img src="assets/logo.svg" width="48" height="48" alt=""><strong>Lens-1.5-Base</strong><span>Generation + editing</span></div>
+        <div class="diagram-connector" aria-hidden="true"></div>
+        <div class="method-node teacher-node"><span class="diagram-label">MoE-NFT</span><strong>Learn to specialize</strong><div class="shared-expert">Shared expert <span>always active</span></div><div class="expert-row"><span>Private</span><span>Private</span><span>Private</span><span>Private</span></div><span>Condition-aware routing</span></div>
+        <div class="diagram-connector" aria-hidden="true"></div>
+        <div class="method-node student-node"><span class="diagram-label">MoRE-OPD</span><div class="dense-symbol" aria-hidden="true"><i></i><i></i><i></i><i></i></div><strong>Distill into one model</strong><span>Dense inference · no routing</span></div>
+      </div>
+      <div class="method-explanation"><article><h3>Joint specialization</h3><p>MoE-NFT trains an always-active shared LoRA expert alongside sparsely activated private experts. Condition-aware gates compose their updates under rewards for both generation and editing.</p></article><article><h3>Dense consolidation</h3><p>MoRE-OPD queries the frozen teacher on student-generated states. Velocity matching, refined with base-referenced extrapolation, transfers the teacher’s capabilities into a single dense student.</p></article></div>
+      <details class="abstract"><summary>Read the abstract<span aria-hidden="true">+</span></summary><p>We present <strong>Lens-MoRE</strong>, a 4B model for unified text-to-image (T2I) generation and instruction-based editing within a single model. Building upon the pretrained Lens T2I model, we construct Lens-Edit-200M with 203M editing pairs and develop Lens-1.5-Base through continual pretraining and supervised fine-tuning. To further enhance both generation and editing, we investigate unified post-training, which remains challenging due to conflicting optimization objectives within shared parameters. Existing post-training approaches struggle to balance these relationships: joint multi-task reinforcement learning (RL) may suffer from optimization interference, whereas independently trained experts followed by on-policy distillation (OPD) overlook cross-task synergies during specialization and may introduce conflicting supervision during consolidation. To address these limitations, we propose a unified post-training framework combining mixture-of-experts negative-aware fine-tuning (MoE-NFT) and MoE-guided on-policy distillation (MoRE-OPD). MoE-NFT jointly optimizes an always-active shared expert and sparsely activated private experts under unified multi-dimensional rewards. Its learned condition-aware gates compose expert updates within one teacher, providing input-dependent velocity supervision. MoRE-OPD queries this frozen routed teacher on student-generated states and consolidates its capabilities into a single dense model through velocity matching, with base-referenced extrapolation refining the target. Experiments across six T2I and editing benchmarks demonstrate the effectiveness of the complete framework while retaining single-model inference without expert routing.</p></details>
+    </section>
+
+    <section class="data-section wrap" id="data" aria-labelledby="data-title"><div class="section-heading"><div><p class="eyebrow">THE FOUNDATION FOR EDITING</p><h2 id="data-title">Lens-Edit-200M</h2></div><p>203 million source–target editing pairs bring together general edits, text editing, public datasets, and programmatic synthesis.</p></div><div class="data-layout"><div class="data-total"><strong>203<span>M</span></strong><p>Editing pairs from 29 sources</p></div><div class="data-breakdown"><div class="data-bar" role="img" aria-label="Private editing pairs 129.9 million; public editing pairs 25.3 million; text editing pairs 25.5 million; programmatically synthesized pairs 22.7 million."><span style="flex:129.9;background:#234552"></span><span style="flex:25.3;background:#397e86"></span><span style="flex:25.5;background:#79afb1"></span><span style="flex:22.7;background:#acbbd0"></span></div><dl><div><dt><i style="background:#234552"></i>Private editing pairs</dt><dd>129.9M</dd></div><div><dt><i style="background:#397e86"></i>Public editing pairs</dt><dd>25.3M</dd></div><div><dt><i style="background:#79afb1"></i>Text editing pairs</dt><dd>25.5M</dd></div><div><dt><i style="background:#acbbd0"></i>Programmatic synthesis</dt><dd>22.7M</dd></div></dl><p class="data-note">Counts are rounded as reported in the manuscript.</p></div></div></section>
+
+    <section class="results-band" id="results" aria-labelledby="results-title"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">EVALUATING BOTH CAPABILITIES</p><h2 id="results-title">One model. Across six benchmarks.</h2></div><p>Post-training results from the project manuscript. All methods below start from the same Lens-1.5-Base model.</p></div>
+      <div class="score-highlights"><div><span>ImgEdit</span><strong>4.45</strong><small>Instruction-based editing</small></div><div><span>GEdit-EN</span><strong>8.55</strong><small>English image editing</small></div><div><span>GenEval</span><strong>0.897</strong><small>Compositional generation</small></div><div><span>LongText</span><strong>0.903</strong><small>Text rendering</small></div></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Post-training benchmark comparison, scroll horizontally on small screens"><table><caption>Generation and editing post-training comparison</caption><thead><tr><th scope="col">Method</th><th scope="col">ImgEdit</th><th scope="col">GEdit-EN</th><th scope="col">GenEval</th><th scope="col">CVTG</th><th scope="col">LongText</th><th scope="col">OneIG-EN</th></tr></thead><tbody>
+        <tr><th scope="row">Lens-1.5-Base</th><td>4.06</td><td>8.25</td><td>0.839</td><td>0.812</td><td>0.863</td><td>0.560</td></tr>
+        <tr><th scope="row">Dense DiffusionNFT</th><td>4.36</td><td>8.54</td><td>0.866</td><td>0.844</td><td>0.884</td><td>0.565</td></tr>
+        <tr><th scope="row">MapReduce LoRA</th><td>4.31</td><td>8.52</td><td>0.868</td><td>0.850</td><td>0.887</td><td>0.566</td></tr>
+        <tr><th scope="row">MoE-NFT (teacher)</th><td>4.42</td><td>8.55</td><td>0.880</td><td>0.857</td><td>0.889</td><td>0.563</td></tr>
+        <tr><th scope="row">Flow-OPD</th><td>4.29</td><td>8.43</td><td>0.862</td><td>0.844</td><td>0.876</td><td>0.554</td></tr>
+        <tr><th scope="row">DiffusionOPD</th><td>4.37</td><td>8.52</td><td>0.889</td><td>0.869</td><td>0.899</td><td>0.553</td></tr>
+        <tr><th scope="row">DanceOPD</th><td>4.44</td><td>8.51</td><td>0.879</td><td><strong>0.872</strong></td><td>0.887</td><td>0.553</td></tr>
+        <tr class="ours"><th scope="row">Lens-MoRE <span>Ours</span></th><td><strong>4.45</strong></td><td><strong>8.55</strong></td><td><strong>0.897</strong></td><td>0.870</td><td><strong>0.903</strong></td><td><strong>0.567</strong></td></tr>
+      </tbody></table></div>
+      <p class="table-note">Higher is better for every metric. Bold follows the unrounded results in the <a href="assets/paper/Lens-MoRE.pdf" target="_blank" rel="noopener">manuscript</a>. Scores use its prompt-enhanced evaluation setting; the gallery above is a separate set of selected qualitative examples.</p>
+    </div></section>
+
+    <section class="closing wrap"><div><p class="eyebrow">LENS FAMILY</p><h2>One model. More possibilities.</h2><p>Explore generation and editing, from a single detail to a whole new scene.</p></div><a class="button primary" href="#demo">Replay the experience</a></section>
+  </main>
+  <footer class="site-footer wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="28" height="28" alt=""><span>Lens<span class="accent">-MoRE</span></span></a><p>Visual inspiration: <a href="https://lensfamily.github.io/LensErase/" target="_blank" rel="noopener noreferrer">LensErase</a> · Demo inspiration: <a href="https://osu-nlp-group.github.io/MagicBrush/" target="_blank" rel="noopener noreferrer">MagicBrush</a></p><span>Private research preview</span></footer>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-header"><div><p class="eyebrow" id="detail-category"></p><h2 id="detail-title"></h2></div><button class="close-button" id="detail-close" type="button" aria-label="Close image details">×</button></div><div class="detail-images" id="detail-images"></div><div class="detail-copy" id="detail-copy"></div></dialog>
+  <noscript><p class="noscript">Enable JavaScript for step controls, comparison sliders, and the image galleries. The demo video and research summary remain available.</p></noscript>
+</body>
+</html>
