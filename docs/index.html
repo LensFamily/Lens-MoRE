@@ -36,7 +36,7 @@
     </section>
 
     <section class="demo-section wrap" id="demo" aria-labelledby="demo-title">
-      <div class="section-heading demo-heading"><div><p class="eyebrow">LENS-MORE IN MOTION</p><h2 id="demo-title">A few words. A new possibility.</h2></div><div class="segmented" id="scene-picker" role="group" aria-label="Choose a demo scene"></div></div>
+      <div class="section-heading demo-heading"><div><p class="eyebrow">LENS-MORE IN MOTION</p><h2 id="demo-title">A few words. A new possibility.</h2></div><div class="scene-navigation"><p id="scene-position" aria-live="polite"></p><button id="previous-scene" type="button" aria-label="Previous editing case">←</button><button id="next-scene" type="button" aria-label="Next editing case">→</button></div></div>
       <div class="demo-shell">
         <div class="demo-media">
           <video id="demo-video" controls muted playsinline loop preload="metadata" aria-label="Lens-MoRE sequential image editing demonstration" poster="assets/images/cafe-step-0.webp"><source src="assets/video/cafe.mp4" type="video/mp4"><p>Your browser cannot play this video. Use the steps to inspect each image.</p></video>
@@ -53,6 +53,7 @@
           <p class="playback-note">Real model outputs · condensed playback</p>
         </div>
       </div>
+      <div class="scene-picker" id="scene-picker" role="group" aria-label="Choose a sequential editing case"></div>
       <p class="demo-footnote">An image, an instruction, and the same model. Select any step to inspect the result, or replay the complete sequence.</p>
     </section>
 
@@ -63,10 +64,10 @@
     </section>
 
     <section class="generation-band" id="generation" aria-labelledby="generation-title"><div class="wrap section">
-      <div class="section-heading"><div><p class="eyebrow">TEXT-TO-IMAGE GENERATION</p><h2 id="generation-title">Start with imagination.</h2></div><p>Landscapes, small wonders, and words that belong in the picture. Explore selected generations and the prompts behind them.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">TEXT-TO-IMAGE GENERATION</p><h2 id="generation-title">Start with imagination.</h2></div><p>From watercolor fields to imagined interiors. Explore Lens-MoRE generations, including selected prompts across all ten MJHQ-30K categories.</p></div>
       <div class="filter-bar"><div class="filters" id="generation-filters" role="group" aria-label="Filter generated images"></div><p id="generation-count" class="result-count" aria-live="polite"></p></div>
       <div class="generation-grid" id="generation-grid"></div>
-      <p class="section-note">Curated qualitative examples, generated with Lens-MoRE. Click an image for its prompt and sampling settings.</p>
+      <p class="section-note">Curated qualitative examples, generated with Lens-MoRE. New showcases use prompts from <a href="https://huggingface.co/datasets/playgroundai/MJHQ-30K" target="_blank" rel="noopener noreferrer">MJHQ-30K</a>. Click an image for its full prompt, source and sampling settings.</p>
     </div></section>
 
     <section class="section wrap method-section" id="method" aria-labelledby="method-title">
