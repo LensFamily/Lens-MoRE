@@ -7,7 +7,7 @@
   <meta name="robots" content="noindex, nofollow, noarchive">
   <meta name="description" content="Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training. Explore sequential edits and text-to-image generation from one dense model.">
   <title>Lens-MoRE — Unified Image Generation and Editing</title>
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/lens-brush.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
   <script src="assets/data/gallery.js" defer></script>
   <script src="app.js" defer></script>
@@ -15,14 +15,14 @@
 <body>
   <a class="skip-link" href="#demo">Skip to the demo</a>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Lens-MoRE home"><img src="assets/logo.svg" width="32" height="32" alt=""><span>Lens<span class="accent">-MoRE</span></span></a>
+    <a class="brand" href="#top" aria-label="Lens-MoRE home"><img src="assets/lens-brush.png" width="32" height="32" alt=""><span>Lens<span class="accent">-MoRE</span></span></a>
     <nav aria-label="Main navigation"><a href="#demo">Demo</a><a href="#editing">Editing</a><a href="#generation">Generation</a><a href="#method">Method</a><a href="#data">Data</a><a href="#results">Results</a></nav>
     <span class="private-label">Private preview</span>
   </header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="page-title">
       <p class="eyebrow hero-eyebrow">ONE MODEL. GENERATE. EDIT. REIMAGINE.</p>
-      <h1 id="page-title"><img src="assets/logo.svg" width="78" height="78" alt="">Lens<span class="accent">-MoRE</span></h1>
+      <h1 id="page-title"><img src="assets/lens-brush.png" width="78" height="78" alt="">Lens<span class="accent">-MoRE</span></h1>
       <h2>Unified Image Generation and Editing<br class="desktop-break"> with Sparse-to-Dense Post-Training</h2>
       <p class="hero-description">From the first idea to the final detail.<br>Bring images to life, then make them your own.</p>
       <div class="authors" aria-label="Authors"><span>Qinhong Yang<sup>1</sup></span><span>Yanchen Dong<sup>2</sup></span><span>Xiuyu Wu<sup>3</sup></span><span>Sirui Zhang<sup>1</sup></span><span>Yunuo Chen<sup>4</sup></span><span>Jinjing Zhao<sup>5</sup></span><span>Dong Chen<sup>6</sup></span><span>Fangyun Wei<sup>6</sup></span><span>Tianyi Wei<sup>6</sup></span><span>Ziyu Wan<sup>6</sup></span><span>Dongdong Chen<sup>6</sup></span><span>Ji Li<sup>6</sup></span><span>Xulin Li<sup>1</sup></span><span>Tao Gong<sup>1</sup></span><span>Qi Chu<sup>1</sup></span><span>Nenghai Yu<sup>1</sup></span></div>
@@ -61,6 +61,7 @@
       <div class="section-heading"><div><p class="eyebrow">INSTRUCTION-BASED EDITING</p><h2 id="editing-title">Change the detail.<br>Keep the story.</h2></div><p>Color, objects, seasons, and text. Drag to compare each input with its edited result, and open a case to read the full instruction.</p></div>
       <div class="filter-bar"><div class="filters" id="edit-filters" role="group" aria-label="Filter editing examples"></div><p id="edit-count" class="result-count" aria-live="polite"></p></div>
       <div class="editing-grid" id="editing-grid"></div>
+      <p class="section-note">Additional examples use source images and instructions from VINS-4KEval, released with <a href="https://huggingface.co/datasets/openvivo/VINS-120K" target="_blank" rel="noopener noreferrer">VINS-120K</a>. Their edited results are newly generated with Lens-MoRE.</p>
     </section>
 
     <section class="generation-band" id="generation" aria-labelledby="generation-title"><div class="wrap section">
@@ -73,7 +74,7 @@
     <section class="section wrap method-section" id="method" aria-labelledby="method-title">
       <div class="section-heading"><div><p class="eyebrow">SPECIALIZE, THEN DISTILL</p><h2 id="method-title">Shared knowledge.<br>Specialized capabilities.</h2></div><p>Lens-MoRE combines a routed teacher with on-policy distillation to bring generation and editing together in a single dense model.</p></div>
       <div class="method-diagram" role="img" aria-label="Lens-1.5-Base initializes MoE-NFT, which learns one shared expert and four private experts. MoRE-OPD distills the frozen routed teacher into one dense model for generation and editing.">
-        <div class="method-node base-node"><span class="diagram-label">UNIFIED BASE</span><img src="assets/logo.svg" width="48" height="48" alt=""><strong>Lens-1.5-Base</strong><span>Generation + editing</span></div>
+        <div class="method-node base-node"><span class="diagram-label">UNIFIED BASE</span><img src="assets/lens-brush.png" width="48" height="48" alt=""><strong>Lens-1.5-Base</strong><span>Generation + editing</span></div>
         <div class="diagram-connector" aria-hidden="true"></div>
         <div class="method-node teacher-node"><span class="diagram-label">MoE-NFT</span><strong>Learn to specialize</strong><div class="shared-expert">Shared expert <span>always active</span></div><div class="expert-row"><span>Private</span><span>Private</span><span>Private</span><span>Private</span></div><span>Condition-aware routing</span></div>
         <div class="diagram-connector" aria-hidden="true"></div>
@@ -96,7 +97,7 @@
 
     <section class="closing wrap"><div><p class="eyebrow">LENS FAMILY</p><h2>One model. More possibilities.</h2><p>Explore generation and editing, from a single detail to a whole new scene.</p></div><a class="button primary" href="#demo">Replay the experience</a></section>
   </main>
-  <footer class="site-footer wrap"><a class="brand" href="#top"><img src="assets/logo.svg" width="28" height="28" alt=""><span>Lens<span class="accent">-MoRE</span></span></a><p>Visual inspiration: <a href="https://lensfamily.github.io/LensErase/" target="_blank" rel="noopener noreferrer">LensErase</a> · Demo inspiration: <a href="https://osu-nlp-group.github.io/MagicBrush/" target="_blank" rel="noopener noreferrer">MagicBrush</a></p><span>Private research preview</span></footer>
+  <footer class="site-footer wrap"><a class="brand" href="#top"><img src="assets/lens-brush.png" width="28" height="28" alt=""><span>Lens<span class="accent">-MoRE</span></span></a><p>Visual inspiration: <a href="https://lensfamily.github.io/LensErase/" target="_blank" rel="noopener noreferrer">LensErase</a> · Demo inspiration: <a href="https://osu-nlp-group.github.io/MagicBrush/" target="_blank" rel="noopener noreferrer">MagicBrush</a></p><span>Private research preview</span></footer>
   <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-header"><div><p class="eyebrow" id="detail-category"></p><h2 id="detail-title"></h2></div><button class="close-button" id="detail-close" type="button" aria-label="Close image details">×</button></div><div class="detail-images" id="detail-images"></div><div class="detail-copy" id="detail-copy"></div></dialog>
   <noscript><p class="noscript">Enable JavaScript for step controls, comparison sliders, and the image galleries. The demo video and research summary remain available.</p></noscript>
 </body>
