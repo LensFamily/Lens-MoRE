@@ -85,48 +85,48 @@ window.LENS_MORE = {
       "stepDuration": 5
     },
     {
-      "id": "cactus-splash",
-      "shortTitle": "Water & cactus",
-      "title": "An unexpected splash",
-      "description": "A fruit becomes a cactus. A small bloom and a new backdrop complete the still life.",
-      "category": "Creative edits",
-      "sourceDataset": "REDEdit-Bench",
-      "sourceNote": "The source image is from REDEdit-Bench. All 3 edits are generated with the same Lens-MoRE checkpoint.",
+      "id": "birthday",
+      "shortTitle": "Birthday",
+      "title": "Make a wish",
+      "description": "Add the year, light four candles and make a wish.",
+      "category": "Food",
+      "sourceDataset": "GEditBench v2",
+      "sourceNote": "The source image is from GEditBench v2. All three edits are generated with the same Lens-MoRE checkpoint.",
       "steps": [
         {
           "label": "Original",
-          "prompt": "Source image from REDEdit-Bench.",
-          "image": "assets/images/sequence-cactus-splash-step-0.webp",
-          "modelLabel": "REDEdit-Bench source image",
+          "prompt": "Source image from GEditBench v2.",
+          "image": "assets/images/sequence-birthday-step-0.webp",
+          "modelLabel": "GEditBench v2 source image",
           "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
         },
         {
-          "label": "A surprising replacement",
-          "prompt": "Replace the yellow-green fruit near the center-right of the image with a green cactus with visible spines, occupying approximately the same position and overall area. Remove the fruit skin and stem entirely, and do not add a pot. Keep the cactus suspended within the existing splash, allowing the water to wrap around and contact its surface naturally. Preserve the overall arrangement of airborne droplets and splashing water, making only the local adjustments needed where the water meets the cactus. Retain the dark, blurred gray background, close-up composition, and stronger illumination from the left, with shadows and wet highlights on the cactus consistent with the surrounding water.",
-          "seed": 442011,
+          "label": "Hello, 2026",
+          "prompt": "Add gold number candles 2026 on the cake.",
+          "seed": 432121,
           "cfg": 2.25,
           "steps": 50,
-          "image": "assets/images/sequence-cactus-splash-step-1.webp"
+          "image": "assets/images/sequence-birthday-step-1.webp"
         },
         {
-          "label": "A single bloom",
-          "prompt": "Add one small vivid magenta cactus flower growing naturally from the top of the suspended green cactus. Preserve its shape and spines, every surrounding water splash and droplet, lighting and dark background. Do not add a pot.",
-          "seed": 442012,
+          "label": "Four little flames",
+          "prompt": "Light the four existing gold number candles 2026 on the cake. Add exactly one small realistic candle flame to the wick of each of the four numbers. Preserve the exact digits 2 0 2 6, their arrangement, the white horse decoration, yellow flowers and chocolate cake.",
+          "seed": 432122,
           "cfg": 2.25,
           "steps": 50,
-          "image": "assets/images/sequence-cactus-splash-step-2.webp"
+          "image": "assets/images/sequence-birthday-step-2.webp"
         },
         {
-          "label": "An indigo backdrop",
-          "prompt": "Change only the blurred dark gray background to a deep indigo-blue studio backdrop. Preserve the suspended green spiny cactus, its single magenta flower, all water splashes and droplets, lighting and framing.",
-          "seed": 442013,
+          "label": "Time for a wish",
+          "prompt": "Dim the room to a cozy evening, keeping the four gold number candles 2026 burning with exactly four small warm flames. Preserve the four readable digits 2 0 2 6, horse decoration, yellow flowers and the cake shape and camera angle.",
+          "seed": 432123,
           "cfg": 2.25,
           "steps": 50,
-          "image": "assets/images/sequence-cactus-splash-step-3.webp"
+          "image": "assets/images/sequence-birthday-step-3.webp"
         }
       ],
-      "video": "assets/video/sequence-cactus-splash.mp4",
-      "thumbnail": "assets/images/sequence-cactus-splash-thumb.webp",
+      "video": "assets/video/sequence-birthday.mp4",
+      "thumbnail": "assets/images/sequence-birthday-thumb.webp",
       "stepDuration": 5
     },
     {
@@ -283,51 +283,6 @@ window.LENS_MORE = {
       ],
       "video": "assets/video/sequence-cat-chair.mp4",
       "thumbnail": "assets/images/sequence-cat-chair-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "meadow",
-      "shortTitle": "Meadow",
-      "title": "A story in the meadow",
-      "description": "A sheep takes its place beneath the tree. A little bell and a frosty morning follow.",
-      "category": "Nature",
-      "sourceDataset": "REDEdit-Bench",
-      "sourceNote": "The source image is from REDEdit-Bench. All three edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from REDEdit-Bench.",
-          "image": "assets/images/sequence-meadow-step-0.webp",
-          "modelLabel": "REDEdit-Bench source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "A sheep in the meadow",
-          "prompt": "Replace the deer with a sheep.",
-          "seed": 432041,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-meadow-step-1.webp"
-        },
-        {
-          "label": "A tiny bell",
-          "prompt": "Add a narrow red fabric collar with one small brass bell around the sheep's neck. Keep the sheep's face, body, legs and position, tree and landscape unchanged.",
-          "seed": 432042,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-meadow-step-2.webp"
-        },
-        {
-          "label": "A frosty morning",
-          "prompt": "Cover the grass with a light delicate layer of white morning frost, keeping the same ground contours and tree. Preserve the sheep and its narrow red collar with a small brass bell, its pose and all scene geometry.",
-          "seed": 432043,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-meadow-step-3.webp"
-        }
-      ],
-      "video": "assets/video/sequence-meadow.mp4",
-      "thumbnail": "assets/images/sequence-meadow-thumb.webp",
       "stepDuration": 5
     },
     {
@@ -500,215 +455,6 @@ window.LENS_MORE = {
       ],
       "video": "assets/video/sequence-great-wall.mp4",
       "thumbnail": "assets/images/sequence-great-wall-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "cocktail",
-      "shortTitle": "Cocktail",
-      "title": "A fresh twist",
-      "description": "Fresh mint, a blood-orange garnish and a natural cork coaster.",
-      "category": "Food",
-      "sourceDataset": "GEditBench v2",
-      "sourceNote": "The source image is from GEditBench v2. All 3 edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from GEditBench v2.",
-          "image": "assets/images/sequence-cocktail-step-0.webp",
-          "modelLabel": "GEditBench v2 source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "Fresh mint",
-          "prompt": "Replace the rosemary in the cocktail with mint leaves.",
-          "seed": 432071,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-cocktail-step-1.webp"
-        },
-        {
-          "label": "A blood-orange garnish",
-          "prompt": "Add one thin blood-orange wheel clipped naturally over the right glass rim. Its cut flesh is distinctly ruby red to burgundy across most segments, with translucent crimson backlighting, a thin orange rind and pale pith. Keep all existing mint, ice, yellow drink, glass, coaster and background.",
-          "seed": 462022,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-cocktail-step-2.webp"
-        },
-        {
-          "label": "Natural cork",
-          "prompt": "Replace only the dark round coaster under the cocktail glass with a round light natural cork coaster of the same size. Preserve the glass, drink, ice, mint leaves and blood-orange slice.",
-          "seed": 462023,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-cocktail-step-3.webp"
-        }
-      ],
-      "video": "assets/video/sequence-cocktail.mp4",
-      "thumbnail": "assets/images/sequence-cocktail-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "patisserie",
-      "shortTitle": "Pâtisserie",
-      "title": "The finishing touch",
-      "description": "Simplify the garnish, change the glaze and add a fresh finishing touch.",
-      "category": "Food",
-      "sourceDataset": "REDEdit-Bench",
-      "sourceNote": "The source image is from REDEdit-Bench. All three edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from REDEdit-Bench.",
-          "image": "assets/images/sequence-patisserie-step-0.webp",
-          "modelLabel": "REDEdit-Bench source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "Remove the cream",
-          "prompt": "Remove only the crossed white cream sticks. Keep the original small pale purple flower and its visible green base exactly where they are on the dessert. Reveal the caramel glaze behind the removed sticks. Keep the round dome, glaze highlights, crumb base, gold support, plate and fork.",
-          "seed": 452031,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-patisserie-step-1.webp"
-        },
-        {
-          "label": "Dark chocolate glaze",
-          "prompt": "On the repaired step-1 input, change only the dome’s golden caramel glaze to a deep glossy chocolate-brown glaze. Preserve the exact existing pale purple flower, its petals, position and green base, plus the dessert contour, highlights, crumb base, gold support, plate and fork.",
-          "seed": 452032,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-patisserie-step-2.webp"
-        },
-        {
-          "label": "Three raspberries",
-          "prompt": "Add exactly three small distinct red raspberries to the white plate left of the dessert. Arrange them in a clearly separated triangle, one toward the back and two toward the front, with space between each berry and away from the fork. There must be exactly three berries total and no other new garnish. Preserve the chocolate dome, existing pale purple flower, plate, and lighting.",
-          "seed": 452033,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-patisserie-step-3.webp"
-        }
-      ],
-      "video": "assets/video/sequence-patisserie.mp4",
-      "thumbnail": "assets/images/sequence-patisserie-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "birthday",
-      "shortTitle": "Birthday",
-      "title": "Make a wish",
-      "description": "Add the year, light four candles and make a wish.",
-      "category": "Food",
-      "sourceDataset": "GEditBench v2",
-      "sourceNote": "The source image is from GEditBench v2. All three edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from GEditBench v2.",
-          "image": "assets/images/sequence-birthday-step-0.webp",
-          "modelLabel": "GEditBench v2 source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "Hello, 2026",
-          "prompt": "Add gold number candles 2026 on the cake.",
-          "seed": 432121,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-birthday-step-1.webp"
-        },
-        {
-          "label": "Four little flames",
-          "prompt": "Light the four existing gold number candles 2026 on the cake. Add exactly one small realistic candle flame to the wick of each of the four numbers. Preserve the exact digits 2 0 2 6, their arrangement, the white horse decoration, yellow flowers and chocolate cake.",
-          "seed": 432122,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-birthday-step-2.webp"
-        },
-        {
-          "label": "Time for a wish",
-          "prompt": "Dim the room to a cozy evening, keeping the four gold number candles 2026 burning with exactly four small warm flames. Preserve the four readable digits 2 0 2 6, horse decoration, yellow flowers and the cake shape and camera angle.",
-          "seed": 432123,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-birthday-step-3.webp"
-        }
-      ],
-      "video": "assets/video/sequence-birthday.mp4",
-      "thumbnail": "assets/images/sequence-birthday-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "dining",
-      "shortTitle": "Dining",
-      "title": "An occasion, reimagined",
-      "description": "Clear the corner, then bring sage-green details to the table. A fresh take on a festive room.",
-      "category": "Interiors",
-      "sourceDataset": "REDEdit-Bench",
-      "sourceNote": "The source image is from REDEdit-Bench. All 2 edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from REDEdit-Bench.",
-          "image": "assets/images/sequence-dining-step-0.webp",
-          "modelLabel": "REDEdit-Bench source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "Make room",
-          "prompt": "Remove the Christmas tree.",
-          "seed": 432061,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-dining-step-1.webp"
-        },
-        {
-          "label": "Sage-green candles",
-          "prompt": "Change only the tall slender white taper candles on the dining table to muted sage green wax. Keep every candle's shape, height and location. Preserve the shorter thick white candles, glass holders, tableware and empty corner in the background.",
-          "seed": 432062,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-dining-step-2.webp"
-        }
-      ],
-      "video": "assets/video/sequence-dining.mp4",
-      "thumbnail": "assets/images/sequence-dining-thumb.webp",
-      "stepDuration": 5
-    },
-    {
-      "id": "timber-house",
-      "shortTitle": "Timber house",
-      "title": "Warmth in winter",
-      "description": "Snow outside, warm light within. Turn a summer house into a welcoming winter retreat.",
-      "category": "Architecture",
-      "sourceDataset": "GEditBench v2",
-      "sourceNote": "The source image is from GEditBench v2. All 2 edits are generated with the same Lens-MoRE checkpoint.",
-      "steps": [
-        {
-          "label": "Original",
-          "prompt": "Source image from GEditBench v2.",
-          "image": "assets/images/sequence-timber-house-step-0.webp",
-          "modelLabel": "GEditBench v2 source image",
-          "outputNote": "Benchmark source image, displayed at its original aspect ratio with web encoding."
-        },
-        {
-          "label": "Let it snow",
-          "prompt": "Change the season to winter with snow covering everything.",
-          "seed": 432091,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-timber-house-step-1.webp"
-        },
-        {
-          "label": "Welcome home",
-          "prompt": "Turn on warm amber lights inside the wooden house so its existing window panes glow softly from within. Preserve the positions and shapes of all windows, wood siding, snow-covered roof, ground, stone foundation and trees.",
-          "seed": 432092,
-          "cfg": 2.25,
-          "steps": 50,
-          "image": "assets/images/sequence-timber-house-step-2.webp"
-        }
-      ],
-      "video": "assets/video/sequence-timber-house.mp4",
-      "thumbnail": "assets/images/sequence-timber-house-thumb.webp",
       "stepDuration": 5
     },
     {
