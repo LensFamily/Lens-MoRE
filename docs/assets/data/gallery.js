@@ -628,21 +628,6 @@ window.LENS_MORE = {
   ],
   "generations": [
     {
-      "id": "mjhq-sofa-2",
-      "title": "A room in bloom",
-      "category": "Indoor",
-      "image": "assets/images/mjhq-sofa-2.webp",
-      "prompt": "a red sofa in a room, in the style of vibrant florals, dramatic use of shadows, rug, handcrafted designs, detailed monochrome, romantic chiaroscuro",
-      "seed": 412091,
-      "cfg": 5.0,
-      "steps": 50,
-      "width": 1024,
-      "height": 1024,
-      "dataset": "MJHQ-30K",
-      "datasetId": "44891f4c69e3f6c6f18f98b11e9aecaba33ef567",
-      "outputNote": "Generated with Lens-MoRE from an original MJHQ-30K prompt. Category: indoor. Dataset ID: 44891f4c69e3f6c6f18f98b11e9aecaba33ef567.\nModel output, displayed with lossless web encoding. No content retouching."
-    },
-    {
       "id": "mjhq-fox-2",
       "title": "A fox at sunset",
       "category": "Animals",
@@ -821,21 +806,6 @@ window.LENS_MORE = {
       "dataset": "MJHQ-30K",
       "datasetId": "05f63704070519a83ea9282f4761064f7f18c77e",
       "outputNote": "Generated with Lens-MoRE from an original MJHQ-30K prompt. Category: plants. Dataset ID: 05f63704070519a83ea9282f4761064f7f18c77e.\nModel output, displayed with lossless web encoding. No content retouching."
-    },
-    {
-      "id": "mjhq-mountain-logo-2",
-      "title": "A mountain emblem",
-      "category": "Logo",
-      "image": "assets/images/mjhq-mountain-logo-2.webp",
-      "prompt": "Logo, black mountain silhouette with colored sky, flat 2D shading, isolated white background, hard edges, anime style, minimalism ",
-      "seed": 412131,
-      "cfg": 5.0,
-      "steps": 50,
-      "width": 1024,
-      "height": 1024,
-      "dataset": "MJHQ-30K",
-      "datasetId": "714e0a430fb09cc50ad60943d5a651677cb86041",
-      "outputNote": "Generated with Lens-MoRE from an original MJHQ-30K prompt. Category: logo. Dataset ID: 714e0a430fb09cc50ad60943d5a651677cb86041.\nModel output, displayed with lossless web encoding. No content retouching."
     },
     {
       "id": "generated-014",
