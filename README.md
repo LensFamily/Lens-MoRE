@@ -4,9 +4,7 @@
   <img src="docs/assets/lens-brush.png" alt="Lens-MoRE logo" width="100" />
 </a>
 
-# [Lens-MoRE](https://lensfamily.github.io/Lens-MoRE/)
-
-### Unified Image Generation and Editing<br />with Sparse-to-Dense Post-Training
+# Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training
 
 <p>
 Qinhong Yang<sup>1</sup>, Yanchen Dong<sup>2</sup>, Xiuyu Wu<sup>3</sup>, Sirui Zhang<sup>1</sup>, Yunuo Chen<sup>4</sup>,<br />
