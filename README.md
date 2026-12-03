@@ -1,14 +1,35 @@
 <div align="center">
 
 <a href="https://lensfamily.github.io/Lens-MoRE/">
-  <img src="docs/assets/lens-brush.png" alt="Lens-MoRE" width="96" />
+  <img src="docs/assets/lens-brush.png" alt="Lens-MoRE logo" width="100" />
 </a>
 
-# [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://lensfamily.github.io/Lens-MoRE/)
+# [Lens-MoRE](https://lensfamily.github.io/Lens-MoRE/)
 
-**One model for text-to-image generation and instruction-based image editing.**
+### Unified Image Generation and Editing<br />with Sparse-to-Dense Post-Training
 
-Project page: private preview. Public access is coming soon.
+<p>
+Qinhong Yang<sup>1</sup>, Yanchen Dong<sup>2</sup>, Xiuyu Wu<sup>3</sup>, Sirui Zhang<sup>1</sup>, Yunuo Chen<sup>4</sup>,<br />
+Jinjing Zhao<sup>5</sup>, Dong Chen<sup>6</sup>, Fangyun Wei<sup>6</sup>, Tianyi Wei<sup>6</sup>, Ziyu Wan<sup>6</sup>,<br />
+Dongdong Chen<sup>6</sup>, Ji Li<sup>6</sup>, Xulin Li<sup>1</sup>, Tao Gong<sup>1</sup>, Qi Chu<sup>1</sup>, Nenghai Yu<sup>1</sup>
+</p>
+
+<p>
+<sup>1</sup> USTC &nbsp; <sup>2</sup> Peking University &nbsp; <sup>3</sup> Nankai University<br />
+<sup>4</sup> Shanghai Jiao Tong University &nbsp; <sup>5</sup> University of Sydney &nbsp; <sup>6</sup> Microsoft
+</p>
+
+<p>
+<a href="https://lensfamily.github.io/Lens-MoRE/"><img src="https://img.shields.io/badge/Project-Page-137D89?style=flat-square" alt="Project page" height="24" /></a>
+&nbsp;
+<a href="#inference"><img src="https://img.shields.io/badge/Code-Coming_Soon-233D56?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code coming soon" height="24" /></a>
+&nbsp;
+<a href="docs/assets/paper/Lens-MoRE.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B64A46?style=flat-square" alt="Paper PDF" height="24" /></a>
+&nbsp;
+<a href="https://github.com/LensFamily/Lens-MoRE"><img src="https://img.shields.io/badge/GitHub-Star-white?style=flat-square&amp;logo=github&amp;logoColor=181717" alt="Star this repository" height="24" /></a>
+</p>
+
+**Code coming soon.** If you like Lens-MoRE, please consider starring this repository.
 
 </div>
 
