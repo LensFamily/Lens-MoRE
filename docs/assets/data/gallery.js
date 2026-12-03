@@ -592,22 +592,6 @@ window.LENS_MORE = {
       "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: human/human_00011.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching."
     },
     {
-      "id": "vins-018-1",
-      "title": "Keep the spotlight",
-      "category": "Removal",
-      "before": "assets/images/vins-018-1-before.webp",
-      "after": "assets/images/vins-018-1-after.webp",
-      "width": 1254,
-      "height": 836,
-      "prompt": "Remove the second cow in the background",
-      "seed": 630307,
-      "steps": 50,
-      "cfg": 2.25,
-      "dataset": "VINS-4KEval",
-      "datasetId": "animals/animals_00005.png",
-      "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: animals/animals_00005.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching."
-    },
-    {
       "id": "vins-074-1",
       "title": "A quieter canal",
       "category": "Removal",
@@ -638,22 +622,6 @@ window.LENS_MORE = {
       "dataset": "VINS-4KEval",
       "datasetId": "objects/objects_00011.png",
       "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: objects/objects_00011.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching."
-    },
-    {
-      "id": "vins-485-1",
-      "title": "A wooden hull, polished",
-      "category": "Materials",
-      "before": "assets/images/vins-485-1-before.webp",
-      "after": "assets/images/vins-485-1-after.webp",
-      "width": 1254,
-      "height": 836,
-      "prompt": "Replace the boat's hull with a polished wood finish",
-      "seed": 638246,
-      "steps": 50,
-      "cfg": 2.25,
-      "dataset": "VINS-4KEval",
-      "datasetId": "transportation/transportation_00011.png",
-      "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: transportation/transportation_00011.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching."
     },
     {
       "id": "vins-099-1",
