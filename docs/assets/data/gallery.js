@@ -653,7 +653,8 @@ window.LENS_MORE = {
       "cfg": 2.25,
       "dataset": "VINS-4KEval",
       "datasetId": "scene/scene_00004.png",
-      "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: scene/scene_00004.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching."
+      "outputNote": "Input image and original instruction: VINS-4KEval, released with VINS-120K. Source: scene/scene_00004.png. Original input: 5040 × 3360; input reduced proportionally to 1254 × 836 for inference.\nNew Lens-MoRE output, displayed with lossless web encoding. No content retouching.\nThe gallery preview uses the same centered 2:3 crop for input and output. Full images are shown in this detail view.",
+      "previewAspectRatio": "2 / 3"
     },
     {
       "id": "vins-489-1",

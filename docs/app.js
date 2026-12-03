@@ -230,7 +230,8 @@
     items.forEach((item) => {
       const article = element('article', 'edit-card');
       const compare = element('div', 'comparison');
-      if (item.width && item.height) compare.style.aspectRatio = `${item.width} / ${item.height}`;
+      if (item.previewAspectRatio) compare.style.aspectRatio = item.previewAspectRatio;
+      else if (item.width && item.height) compare.style.aspectRatio = `${item.width} / ${item.height}`;
       for (const [src, side] of [[item.after, 'after'], [item.before, 'before']]) {
         const img = element('img', side);
         img.src = src;
@@ -239,6 +240,10 @@
         img.decoding = 'async';
         img.width = item.width || 1280;
         img.height = item.height || 960;
+        if (item.previewAspectRatio) {
+          img.style.objectFit = 'cover';
+          img.style.objectPosition = '50% 50%';
+        }
         compare.append(img);
       }
       const range = element('input');
