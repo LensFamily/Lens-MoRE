@@ -22,7 +22,7 @@ Dongdong Chen<sup>6</sup>, Ji Li<sup>6</sup>, Xulin Li<sup>1</sup>, Tao Gong<sup
 &nbsp;
 <a href="#inference"><img src="https://img.shields.io/badge/Code-Coming_Soon-233D56?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Code coming soon" height="24" /></a>
 &nbsp;
-<a href="docs/assets/paper/Lens-MoRE.pdf"><img src="https://img.shields.io/badge/Paper-PDF-B64A46?style=flat-square" alt="Paper PDF" height="24" /></a>
+<a href="https://arxiv.org/pdf/2612.05807"><img src="https://img.shields.io/badge/Paper-PDF-B64A46?style=flat-square" alt="Paper PDF" height="24" /></a>
 &nbsp;
 <a href="https://github.com/LensFamily/Lens-MoRE"><img src="https://img.shields.io/badge/GitHub-Star-white?style=flat-square&amp;logo=github&amp;logoColor=181717" alt="Star this repository" height="24" /></a>
 </p>
