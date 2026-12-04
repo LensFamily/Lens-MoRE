@@ -159,7 +159,7 @@ edited.save("lens-more-edit.png")
 
 Both methods return a list of PIL images. Set `width` and `height` to multiples of 32. For editing, the source image is resized to these dimensions, so choose dimensions that preserve its aspect ratio. To continue editing, pass the previous output as the next `source_image`.
 
-### Paper
+# Paper
 
 [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) (arXiv:2612.05807).
 
