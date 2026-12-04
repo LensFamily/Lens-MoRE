@@ -161,7 +161,7 @@ Both methods return a list of PIL images. Set `width` and `height` to multiples 
 
 ### Paper
 
-# [Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) (arXiv:2612.05807).
+[Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training](https://arxiv.org/abs/2612.05807) (arXiv:2612.05807).
 
 ## Responsible AI
 
